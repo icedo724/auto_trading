@@ -1,5 +1,5 @@
 {
-  "cash": 294469.33701670833,
+  "cash": 394469.33701670833,
   "positions": {
     "KRW-ADA": 0.0,
     "KRW-BTC": 0.0,
@@ -8,7 +8,7 @@
     "KRW-SOL": 0.0
   },
   "avg_price": {},
-  "total_deposited": 300000.0,
+  "total_deposited": 400000.0,
   "initial_cash": 100000,
   "total_fees": 1056.916359350471,
   "fills": [
@@ -1354,16 +1354,16 @@
     }
   ],
   "last_bar": {
-    "KRW-BTC": "2026-11-30",
-    "KRW-ETH": "2026-11-30",
-    "KRW-XRP": "2026-11-30",
-    "KRW-SOL": "2026-11-30",
-    "KRW-ADA": "2026-11-30"
+    "KRW-BTC": "2026-12-01",
+    "KRW-ETH": "2026-12-01",
+    "KRW-XRP": "2026-12-01",
+    "KRW-SOL": "2026-12-01",
+    "KRW-ADA": "2026-12-01"
   },
-  "last_contribution": "2026-11",
+  "last_contribution": "2026-12",
   "nav": 0.7404817743994686,
   "peak_nav": 1.0860076194029888,
-  "last_equity": 294469.33701670833,
+  "last_equity": 394469.33701670833,
   "halted": true,
   "halt_until": "",
   "halt_events": [
@@ -1376,6 +1376,6 @@
     }
   ],
   "created_at": "2026-08-20T01:57:29+00:00",
-  "updated_at": "2026-11-30T08:47:22+00:00",
+  "updated_at": "2026-12-01T16:21:24+00:00",
   "version": 1
 }
